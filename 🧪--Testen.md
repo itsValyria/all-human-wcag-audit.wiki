@@ -31,6 +31,22 @@ Hier een vertraagde versie van de footer, zodat je het goed kan zien.
 
 # 📅 16-10-2023 | Screenreader
 
+[ do on mac ]
+
 # 📅 16-10-2023 | Interactive Elements
 
+De website maakt in de ```<nav>``` gebruik van een ```:hover``` om duidelijk te maken over welke knop je heen gaat. Er is sprake van een underline, zoals [deze](https://web.dev/articles/how-to-review#interactive_elements_like_links_and_buttons_should_indicate_their_purpose_and_state) bron als suggestie geeft. Ook is de actieve pagina gehighlight met een fellere kleur, zodat je kan zien waar je nu bent.
+
+![image](https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/095388f1-7f8e-43e3-a279-9f4673a53e2d)
+
+In de roze gebieden gebruikt deze website de property ```cursor: pointer;``` om duidelijk te maken dat het klikbaar is. Als je de cursor dus niet goed kan zien, is het lastig te zien dat hier een link achter schuilt.
+
+![image](https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/21842953-f6d4-4be3-a516-f6f9bff4118f)
+
+In de footer heeft de knop links ook enkel de property ```cursor: pointer;```, en de knoppen rechts maken gebruik van een kleur/opacity change. Het github icoontje laat zien waar de kleir in veranderd als de selector ```:hover``` actief is.
+
+![image](https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/75a00231-0e5c-4943-8eb5-f6aea14f8c75)
+
 # 📅 16-10-2023 | Headings and Landmarks
+
+
