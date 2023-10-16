@@ -19,4 +19,18 @@ De tweede issue die Lighthouse geeft is ook over color contrast, maar dit gaat d
 
 # 📅 16-10-2023 | Tab
 
+Eigenlijk doet de site het best goed, alle plekken waar je wil kunnen klikken kom je langs; tot je bij de footer komt. De dark-mode knop is namelijk niet bereikbaar met de tab.
+
+Hier zie je een overzicht van de Tab test over de hele website
+
+![Recording 2023-10-16 at 12 53 45](https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/3b39d214-35a5-448f-972d-2b04eb2f7913)
+
+Hier een vertraagde versie van de footer, zodat je het goed kan zien.
+
+![root tab error cropped](https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/320345e8-bb04-45e8-b464-eab7ebd4f44d)
+
 # 📅 16-10-2023 | Screenreader
+
+# 📅 16-10-2023 | Interactive Elements
+
+# 📅 16-10-2023 | Headings and Landmarks
