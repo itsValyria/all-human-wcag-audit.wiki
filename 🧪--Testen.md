@@ -4,7 +4,7 @@ Als website heb ik de site gekozen van een vriend van mij, [UserR00T](https://us
 
 # 📅 16-10-2023 | Lighthouse
 
-In de eerste instantie scored zijn website een score van 92. Dat is groen, dus in ieder geval goed genoeg.. Maar het kan altijd beter ;)
+In de eerste instantie scored zijn website een score van 92. Dat is groen, dus in ieder geval goed genoeg.. Maar het kan altijd beter ;) <br>
 <img width="590" alt="image" src="https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/cd0676cf-be1c-4e5b-8ae4-8f84d23bfb21">
 
 De eerste issue die Lighthouse geeft gaat over de background en foreground color contrast. Deze is niet groot genoeg zodat iedereen de tekst duidelijk kan lezen. Eronder zie je een lijst van elementen die allemaal deze kleur hebben. <br>
