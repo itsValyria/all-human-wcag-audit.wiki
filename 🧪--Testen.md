@@ -57,7 +57,7 @@ In de footer heeft de knop links ook enkel de property ```cursor: pointer;```, e
 
 # 📅 17-10-2023 | Headings and Landmarks
 
-Ik ben met [de screenreader](https://www.nvaccess.org/download/) en ```Shift + H``` over de pagina gaan navigeren om alle headings langs te gaan, en dit was de volgorde waarop dat ging:
+Ik ben met [de screenreader](https://www.nvaccess.org/download/) en de ```H``` toets over de pagina gaan navigeren om alle headings langs te gaan, en dit was de volgorde waarop dat ging:
 
 1. Hi, my name is UserR00T ```h1```
 2. Latest Project BP-ServerBrowser ```h1, link```
