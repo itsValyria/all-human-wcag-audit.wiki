@@ -1,25 +1,10 @@
 # 📅 16-10-2023 | Wie, Wat, Waar?
 
-Als website heb ik de site gekozen van een vriend van mij, [UserR00T](https://userr00t.com/). 
-
-# 📅 16-10-2023 | Lighthouse
-
-In de eerste instantie scored de website een score van 92. Dat is groen, dus in ieder geval goed genoeg.. Maar het kan altijd beter ;) <br>
-
-<img width="590" alt="image" src="https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/cd0676cf-be1c-4e5b-8ae4-8f84d23bfb21">
-
-De eerste issue die Lighthouse geeft gaat over de background en foreground color contrast. Deze is niet groot genoeg zodat iedereen de tekst duidelijk kan lezen. Eronder zie je een lijst van elementen die allemaal deze kleur hebben. <br>
-
-<img width="575" alt="image" src="https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/126baab5-0516-44dd-9012-1923dc70a34a">
-
-De tweede issue die Lighthouse geeft is ook over color contrast, maar dit gaat dan weer specifiek over een link. Eronder geeft Lighthouse aan over welk stukje code dit gaat. <br>
-
-<img width="574" alt="image" src="https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/728d3fc6-665e-4e31-869e-6138332de54f">
-
+Als website heb ik de site gekozen van een vriend van mij, [UserR00T](https://userr00t.com/).
 
 # 📅 16-10-2023 | Tab
 
-Eigenlijk doet de site het best goed, alle plekken waar je wil kunnen klikken kom je langs; tot je bij de footer komt. De dark-mode knop is namelijk niet bereikbaar met de tab. Ook gaat de footer van rechts naar links, inplaats van links naar rechts.
+Eigenlijk doet de site het best goed, alle plekken waar je wil kunnen klikken kom je langs; tot je bij de footer komt. De dark-mode knop is namelijk niet bereikbaar met de tab. Ook gaat de footer van rechts naar links, inplaats van links naar rechts. 
 
 Hier zie je een overzicht van de Tab test over de hele website
 
@@ -35,9 +20,9 @@ First things first, er zijn geen ```<img>```'s aanwezig op de website, en daarom
 
 Ik ben met de screenreader de hele site af gegaan met de pijltjestoets. Alle content in de  ```<nav>``` en ```<main>``` werd goed van links naar rechts voorgelezen, het was duidelijk wat een link was en wat niet. Wat mij op viel was dat in de ```<footer>``` de content van rechts naar links ging, waar dat nergens anders op de site zo was. Dit kan verwarrend zijn voor de beeldvorming van de website. Maar het is tenminste wel functioneel!
 
-De dark mode knop is wederom compleet niet bereikbaar, dus die valt weg uit deze test. De ```alt``` bij het github logo in de footer had iets specifieker gemogen, je hoort nu namelijk alleen 'Github link.' Van wie is deze github link dan? Echter omdat dit een portfolio site is, snap ik het wel. 
+De dark mode knop is wederom compleet niet bereikbaar, dus die valt weg uit deze test. De ```alt``` bij het github logo in de footer had iets specifieker gemogen, je hoort nu namelijk alleen 'Github link.' Van wie is deze github link dan? Echter omdat dit een portfolio site is, snap ik het wel. _**De ```alt``` zou dus iets specifieker kunnen door bijvoorbeeld 'Github profile van UserR00T' oid neer te zetten.**_
 
-Er was in de ```<main>``` content eigenlijk maar één grote flaw aanwezig. Dat gaat over het deel waar de skills worden weergegeven. De screenreader leest namelijk alleen de tekst op, maar niet op hoeveel procent (of elke andere waarde) de progress bar ernaast staat. Als ik nu geen zicht had gehad, had ik dus nooit kunnen weten wat hier stond. Er zou dus iets toegevoegd moeten worden waarmee er door de screenreader opgelezen wordt wat de waarde is van deze progress bar.
+Er was in de ```<main>``` content eigenlijk maar één grote flaw aanwezig. Dat gaat over het deel waar de skills worden weergegeven. De screenreader leest namelijk alleen de tekst op, maar niet op hoeveel procent (of elke andere waarde) de progress bar ernaast staat. Als ik nu geen zicht had gehad, had ik dus nooit kunnen weten wat hier stond. Er zou dus iets toegevoegd moeten worden waarmee er door de screenreader opgelezen wordt wat de waarde is van deze progress bar. Ik zal eerlijk zeggen dat ik, na wat research, niet weet hoe. Misschien met een label?
 
 ![image](https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/3fad907a-a955-4bd9-94cf-e8e2ffaac145)
 
@@ -67,6 +52,6 @@ Ik ben met [de screenreader](https://www.nvaccess.org/download/) en de ```H``` t
 6. Skills Databases ```h1```
 7. Skills CI (Continuous Integration) ```h1```
 
-We zien hier dus duidelijk dat alle headings netjes van boven naar beneden gaan, wat de bedoeling is. Echter is er voor alle headings H1 gebruikt, wat suggereert dat alles even belangrijk is. In de werkelijkheid is de eerste ```h1``` een groot onderdeel van de visuele hiërarchie omdat deze ook een stuk groter is weergegeven op de website. Ik zou daarom suggereren om dat een ```h1``` te laten en bijvoorbeeld de projecten in ```h2```, de skills in ```h3``` zodat er onderscheid gemaakt kan worden. Hieronder nog een verduidelijkte visual, zo gaat het dus helemaal tot aan de onderkant van de website.
+We zien hier dus duidelijk dat alle headings netjes van boven naar beneden gaan, wat de bedoeling is. Echter is er voor alle headings H1 gebruikt, wat suggereert dat alles even belangrijk is. In de werkelijkheid is de eerste ```h1``` een groot onderdeel van de visuele hiërarchie omdat deze ook een stuk groter is weergegeven op de website. _**Ik zou daarom suggereren om dat een ```h1``` te laten en bijvoorbeeld de projecten in ```h2```, de skills in ```h3``` zodat er onderscheid gemaakt kan worden.**_ Hieronder nog een verduidelijkte visual, zo gaat het dus helemaal tot aan de onderkant van de website.
 
 ![image](https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/5ed64661-2b97-41bc-a98c-dddbf603f577)
