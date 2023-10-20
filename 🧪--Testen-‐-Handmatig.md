@@ -5,7 +5,9 @@ Als website heb ik de site gekozen van een vriend van mij, [UserR00T](https://us
 # 📅 16-10-2023 | Tab
 
 Eigenlijk doet de site het best goed, alle plekken waar je wil kunnen klikken kom je langs; tot je bij de footer komt. De dark-mode knop is namelijk niet bereikbaar met de tab. Ook gaat de footer van rechts naar links, inplaats van links naar rechts. Dit komt doordat in de HTML
-de ```<section>``` met de icoontjes als eerst staat. _**Door dit om te draaien en met flexbox te positie aan te passen (bijv ```flex-start``` of ```flex-end```), is dat opgelost.**_
+de ```<section>``` met de icoontjes als eerst staat. _**Door dit om te draaien en met flexbox te positie aan te passen (bijv ```flex-start``` of ```flex-end```), is dat opgelost.**_ 
+
+De dark-mode knop is niet bereikbaar omdat dit een ```<span>``` is, een ''leeg'' element. _**Door deze knop een ```<button>``` te maken zou hij wel verschijnen.**_
 
 Hier zie je een overzicht van de Tab test over de hele website:
 
@@ -19,7 +21,7 @@ Hier een vertraagde versie van de footer, zodat je het goed kan zien:
 
 First things first, er zijn geen ```<img>```'s aanwezig op de website, en daarom dus ook niet veel ```alt```'s.
 
-Ik ben met de screenreader de hele site af gegaan met de pijltjestoets. Alle content in de  ```<nav>``` en ```<main>``` werd goed van links naar rechts voorgelezen, het was duidelijk wat een link was en wat niet. Wat mij op viel was dat in de ```<footer>``` de content van rechts naar links ging, waar dat nergens anders op de site zo was. Dit kan verwarrend zijn voor de beeldvorming van de website. Maar het is tenminste wel functioneel!
+Ik ben met de screenreader de hele site af gegaan met de pijltjestoets. Alle content in de  ```<nav>``` en ```<main>``` werd goed van links naar rechts voorgelezen, het was duidelijk wat een link was en wat niet. Wat mij op viel was dat in de ```<footer>``` de content van rechts naar links ging, waar dat nergens anders op de site zo was. Dit kan verwarrend zijn voor de beeldvorming van de website. Maar het is tenminste wel functioneel! Ook ontbreekt de dark-mode knop, zoals te zien in de tab test.
 
 De dark mode knop is wederom compleet niet bereikbaar, dus die valt weg uit deze test. De ```alt``` bij het github logo in de footer had iets specifieker gemogen, je hoort nu namelijk alleen 'Github link.' Van wie is deze github link dan? Echter omdat dit een portfolio site is, snap ik het wel. _**De ```alt``` zou dus iets specifieker kunnen door bijvoorbeeld 'Github profile van UserR00T' oid neer te zetten.**_
 
