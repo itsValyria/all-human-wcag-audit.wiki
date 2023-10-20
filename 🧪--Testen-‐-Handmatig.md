@@ -4,7 +4,8 @@ Als website heb ik de site gekozen van een vriend van mij, [UserR00T](https://us
 
 # 📅 16-10-2023 | Tab
 
-Eigenlijk doet de site het best goed, alle plekken waar je wil kunnen klikken kom je langs; tot je bij de footer komt. De dark-mode knop is namelijk niet bereikbaar met de tab. Ook gaat de footer van rechts naar links, inplaats van links naar rechts. 
+Eigenlijk doet de site het best goed, alle plekken waar je wil kunnen klikken kom je langs; tot je bij de footer komt. De dark-mode knop is namelijk niet bereikbaar met de tab. Ook gaat de footer van rechts naar links, inplaats van links naar rechts. Dit komt doordat in de HTML
+de ```<section>``` met de icoontjes als eerst staat. _**Door dit om te draaien en met flexbox te positie aan te passen, is dat opgelost.**_
 
 Hier zie je een overzicht van de Tab test over de hele website
 
