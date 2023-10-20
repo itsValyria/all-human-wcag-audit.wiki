@@ -5,13 +5,13 @@ Als website heb ik de site gekozen van een vriend van mij, [UserR00T](https://us
 # 📅 16-10-2023 | Tab
 
 Eigenlijk doet de site het best goed, alle plekken waar je wil kunnen klikken kom je langs; tot je bij de footer komt. De dark-mode knop is namelijk niet bereikbaar met de tab. Ook gaat de footer van rechts naar links, inplaats van links naar rechts. Dit komt doordat in de HTML
-de ```<section>``` met de icoontjes als eerst staat. _**Door dit om te draaien en met flexbox te positie aan te passen, is dat opgelost.**_
+de ```<section>``` met de icoontjes als eerst staat. _**Door dit om te draaien en met flexbox te positie aan te passen (bijv ```flex-start``` of ```flex-end```), is dat opgelost.**_
 
-Hier zie je een overzicht van de Tab test over de hele website
+Hier zie je een overzicht van de Tab test over de hele website:
 
 ![Recording 2023-10-16 at 12 53 45](https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/3b39d214-35a5-448f-972d-2b04eb2f7913)
 
-Hier een vertraagde versie van de footer, zodat je het goed kan zien.
+Hier een vertraagde versie van de footer, zodat je het goed kan zien:
 
 ![root tab error cropped](https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/320345e8-bb04-45e8-b464-eab7ebd4f44d)
 
@@ -23,7 +23,7 @@ Ik ben met de screenreader de hele site af gegaan met de pijltjestoets. Alle con
 
 De dark mode knop is wederom compleet niet bereikbaar, dus die valt weg uit deze test. De ```alt``` bij het github logo in de footer had iets specifieker gemogen, je hoort nu namelijk alleen 'Github link.' Van wie is deze github link dan? Echter omdat dit een portfolio site is, snap ik het wel. _**De ```alt``` zou dus iets specifieker kunnen door bijvoorbeeld 'Github profile van UserR00T' oid neer te zetten.**_
 
-Er was in de ```<main>``` content eigenlijk maar één grote flaw aanwezig. Dat gaat over het deel waar de skills worden weergegeven. De screenreader leest namelijk alleen de tekst op, maar niet op hoeveel procent (of elke andere waarde) de progress bar ernaast staat. Als ik nu geen zicht had gehad, had ik dus nooit kunnen weten wat hier stond. Er zou dus iets toegevoegd moeten worden waarmee er door de screenreader opgelezen wordt wat de waarde is van deze progress bar. Ik zal eerlijk zeggen dat ik, na wat research, niet weet hoe. Misschien met een label?
+Er was in de ```<main>``` content eigenlijk maar één grote flaw aanwezig. Dat gaat over het deel waar de skills worden weergegeven. De screenreader leest namelijk alleen de tekst op, maar niet op hoeveel procent (of elke andere waarde) de progress bar ernaast staat. Als ik nu geen zicht had gehad, had ik dus nooit kunnen weten wat hier stond. Er zou dus iets toegevoegd moeten worden waarmee er door de screenreader opgelezen wordt wat de waarde is van deze progress bar. Ik zal eerlijk zeggen dat ik, na wat research, niet weet hoe qua code. _**In ieder geval weet ik dat het fijn zou zijn om dit met een schaal van 1-100% te laten oplezen door de screenreader.**_ Misschien iets van een label?
 
 ![image](https://github.com/itsValyria/all-human-wcag-audit/assets/76444716/3fad907a-a955-4bd9-94cf-e8e2ffaac145)
 
